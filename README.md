@@ -1,6 +1,6 @@
 # DeclaroBolsa Free — descargas
 
-Binarios gratis de **DeclaroBolsa Free**: genera las tablas de la Renta (casillas 0327, 0328 y 0331) a partir del export de Interactive Brokers, con FIFO, tipos oficiales del BCE y la regla de los dos meses. Hasta 100 operaciones del ejercicio, acciones y ETF. Todo se procesa en tu ordenador.
+Binarios gratis de **DeclaroBolsa Free**: genera las tablas de la Renta (casillas 0327, 0328 y 0331) a partir del export de Interactive Brokers, con FIFO, tipos oficiales del BCE y la regla de los dos meses. Hasta 75 operaciones del ejercicio, acciones y ETF. Todo se procesa en tu ordenador.
 
 **No es asesoramiento fiscal.** Calcula tablas para que las revises antes de presentar tu declaración.
 
@@ -39,7 +39,7 @@ Get-FileHash .\DeclaroBolsaFreeGUI-windows.zip -Algorithm SHA256   # Windows: co
 
 Cómo exportar la Flex Query de IBKR, qué calcula y qué no: en la web, [«Cómo calculamos»](https://declarobolsa.agarnung.com/legal/como-calculamos.html).
 
-## ¿Más de 100 operaciones, opciones, cortos o dividendos?
+## ¿Más de 75 operaciones, opciones, cortos o dividendos?
 
 Eso es **DeclaroBolsa Pro**: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarobolsa-descargas#precio).
 
