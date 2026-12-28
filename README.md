@@ -10,19 +10,19 @@ Este repositorio **solo contiene binarios, sumas de comprobación y textos legal
 
 ## Descarga
 
-Web: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarobolsa-descargas). Última versión: [Releases](https://github.com/agarnung/declarobolsa-descargas/releases/latest).
+Web: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarobolsa-community). Última versión: [Releases](https://github.com/agarnung/declarobolsa-community/releases/latest).
 
 | Sistema | Ventana (recomendada) | Consola |
 |---|---|---|
-| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-descargas/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | [`DeclaroBolsaFree-windows.zip`](https://github.com/agarnung/declarobolsa-descargas/releases/latest/download/DeclaroBolsaFree-windows.zip) |
-| Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`DeclaroBolsaFreeGUI-linux.tar.gz`](https://github.com/agarnung/declarobolsa-descargas/releases/latest/download/DeclaroBolsaFreeGUI-linux.tar.gz) | [`DeclaroBolsaFree-linux.tar.gz`](https://github.com/agarnung/declarobolsa-descargas/releases/latest/download/DeclaroBolsaFree-linux.tar.gz) |
+| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | [`DeclaroBolsaFree-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-windows.zip) |
+| Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`DeclaroBolsaFreeGUI-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-linux.tar.gz) | [`DeclaroBolsaFree-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-linux.tar.gz) |
 | macOS | Próximamente | Próximamente |
 
 La app está en español.
 
 ## Comprobar la descarga
 
-Cada release trae [`SHA256SUMS.txt`](https://github.com/agarnung/declarobolsa-descargas/releases/latest/download/SHA256SUMS.txt):
+Cada release trae [`SHA256SUMS.txt`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/SHA256SUMS.txt):
 
 ```bash
 sha256sum -c --ignore-missing SHA256SUMS.txt          # Linux
@@ -41,7 +41,7 @@ Cómo exportar la Flex Query de IBKR, qué calcula y qué no: en la web, [«Cóm
 
 ## ¿Más de 75 operaciones, opciones, cortos o dividendos?
 
-Eso es **DeclaroBolsa Pro**: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarobolsa-descargas#precio).
+Eso es **DeclaroBolsa Pro**: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarobolsa-community#precio).
 
 ## ¿Te resulta útil?
 
