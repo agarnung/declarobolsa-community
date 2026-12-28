@@ -4,6 +4,8 @@ Binarios gratis de **DeclaroBolsa Free**: genera las tablas de la Renta (casilla
 
 **No es asesoramiento fiscal.** Calcula tablas para que las revises antes de presentar tu declaración.
 
+<p align="center"><img src="assets/screenshots/02_resultados.png" alt="DeclaroBolsa Free: tabla de acciones con las casillas 0327, 0328 y 0331 (datos inventados)" width="800"></p>
+
 Este repositorio **solo contiene binarios, sumas de comprobación y textos legales**. No hay código fuente.
 
 ## Descarga
