@@ -14,7 +14,7 @@ Web: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarob
 
 | Sistema | Ventana (recomendada) | Consola |
 |---|---|---|
-| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | [`DeclaroBolsaFree-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-windows.zip) |
+| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | Próximamente |
 | Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`DeclaroBolsaFreeGUI-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-linux.tar.gz) | [`DeclaroBolsaFree-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-linux.tar.gz) |
 | macOS | Próximamente | Próximamente |
 
@@ -51,6 +51,7 @@ DeclaroBolsa Free es gratis. Si te ahorra tiempo, puedes invitarme a un café:
 
 ## Legal
 
+- Términos de uso: [`TERMS.md`](TERMS.md) · Privacidad: [`PRIVACY.md`](PRIVACY.md) · Licencia: [`LICENSE`](LICENSE) · Avisos de terceros: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) y [`LICENSES/`](LICENSES/).
 - Titular: Alejandro Garnung Menéndez ([aviso legal](https://declarobolsa.agarnung.com/legal/aviso-legal.html)).
 - Soporte: declarobolsa@agarnung.com.
 - Proyecto independiente: no está afiliado a Interactive Brokers, la AEAT ni Renta Web.

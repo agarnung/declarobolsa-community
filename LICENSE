@@ -1,0 +1,153 @@
+DeclaroBolsa Free — Licencia de uso gratuito
+Copyright (c) 2026 Alejandro Garnung Menéndez. Todos los derechos reservados.
+Versión 1.0, vigente desde el 27/12/2026. La versión en español es la que vale;
+la traducción al inglés que sigue es solo de cortesía.
+
+AL INSTALAR O USAR EL SOFTWARE ACEPTAS ESTA LICENCIA. SI NO LA ACEPTAS, NO LO USES.
+
+AVISO IMPORTANTE. DeclaroBolsa Free es una herramienta informática de ayuda para
+preparar tu declaración. No es asesoramiento ni recomendación fiscal, legal,
+contable ni financiera, no presenta tu declaración y no sustituye a un asesor
+fiscal. Tú decides qué y cómo declaras y eres responsable de revisar los
+resultados y tu declaración antes de presentarla.
+
+1. PARTES
+"Tú" es la persona física o jurídica que usa el Software. "El licenciante" es
+Alejandro Garnung Menéndez, con correo de contacto declarobolsa@agarnung.com.
+"El Software" son los programas DeclaroBolsa Free (CLI y GUI), sus
+actualizaciones y su documentación.
+
+2. LICENCIA GRATUITA
+El licenciante te concede, sin coste, una licencia no exclusiva, mundial y sin
+plazo, salvo terminación (cláusula 8), para instalar y usar el Software para
+fines personales o profesionales en los dispositivos que quieras. Puedes hacer
+las copias de seguridad que necesites.
+
+3. REDISTRIBUCIÓN
+Puedes copiar el Software y dárselo a otras personas solo si:
+(a) lo entregas completo y sin modificar, con este archivo LICENSE, NOTICE.md,
+    THIRD_PARTY_NOTICES.md y la carpeta LICENSES/;
+(b) lo haces gratis: no puedes cobrar por él, venderlo, alquilarlo ni incluirlo
+    en un producto o servicio de pago;
+(c) no lo presentas como tuyo ni das a entender que el licenciante te respalda.
+La copia oficial y sus sumas SHA256 están en
+https://github.com/agarnung/declarobolsa-community.
+
+4. RESTRICCIONES
+No puedes:
+(a) modificar, traducir o adaptar el Software, ni distribuir versiones
+    modificadas;
+(b) descompilar o desensamblar el Software, extraer su código o aplicarle
+    ingeniería inversa, salvo en lo que la ley permita expresamente y salvo
+    lo previsto en la cláusula 5 para los componentes de terceros. Esta
+    licencia no limita los derechos que te reconoce el artículo 100 del texto
+    refundido de la Ley de Propiedad Intelectual: hacer una copia de
+    seguridad (100.2), observar, estudiar o verificar el funcionamiento del
+    Software (100.3) y descompilarlo cuando sea indispensable para la
+    interoperabilidad, con sus límites (100.5 y 100.6);
+(c) quitar, desactivar o eludir el límite de operaciones u otras limitaciones
+    técnicas de la edición gratuita;
+(d) quitar u ocultar avisos de copyright, de licencia o de autoría;
+(e) usar el Software, o partes de él, para crear un producto o servicio
+    competidor.
+
+5. COMPONENTES DE TERCEROS
+Los componentes de terceros mantienen sus licencias: Qt/PySide6 (LGPL-3.0),
+PyInstaller (GPL-2.0 con excepción de bootloader), pandas y numpy
+(BSD-3-Clause) y Python (PSF-2.0). Consulta NOTICE.md, THIRD_PARTY_NOTICES.md
+y LICENSES/. Nada de esta licencia limita los derechos que te dan esas
+licencias. En particular, puedes sustituir las bibliotecas Qt/PySide6 que
+acompañan al Software por versiones modificadas para tu propio uso, y aplicar
+ingeniería inversa en la medida necesaria para depurar esas modificaciones
+(art. 4 de la LGPL-3.0).
+
+6. PRIVACIDAD
+El Software procesa tus CSV en tu ordenador y no envía tus datos a ningún
+servidor. Su única conexión es la descarga de los tipos de cambio públicos del
+Banco Central Europeo. Detalle en PRIVACY.md.
+
+7. NO ES ASESORAMIENTO FISCAL; SIN GARANTÍAS
+7.1. El Software aplica los criterios descritos en docs/VALIDACION_NORMATIVA.md.
+Algunos son discutibles, difieren de la doctrina de la Dirección General de
+Tributos o pueden no coincidir con los de la Administración tributaria, y la
+normativa y los modelos de declaración cambian. El resultado depende además de
+que los datos exportados del bróker estén completos y sean correctos.
+7.2. Debes revisar los resultados y, si tienes dudas, importes relevantes o
+casos complejos, consultar a un asesor fiscal. Eres el único responsable de tu
+declaración.
+7.3. El Software es gratuito y se entrega "tal cual", sin garantía de que no
+tenga errores. En la medida permitida por la ley, el licenciante no responde de
+las cuotas, recargos, intereses o sanciones que resulten de tu declaración, ni
+de la pérdida de datos. Esta limitación no excluye la responsabilidad por dolo
+o culpa grave, ni los daños personales, ni los derechos que la ley reconoce a
+los consumidores.
+7.4. Las condiciones de uso de TERMS.md completan esta cláusula.
+
+8. TERMINACIÓN
+Esta licencia termina automáticamente si incumples las cláusulas 3 o 4. Al
+terminar debes dejar de usar y borrar el Software. Las cláusulas 4, 5, 7, 10 y
+12 siguen vigentes tras la terminación.
+
+9. CAMBIOS EN LA LICENCIA
+Una nueva versión de esta licencia solo se aplica a las versiones del Software
+que la incluyan.
+
+10. LEY APLICABLE Y JURISDICCIÓN
+Esta licencia se rige por la ley española. Si eres consumidor, puedes acudir a
+los tribunales de tu domicilio y conservas la protección de las normas
+imperativas de tu país de residencia en la UE.
+
+11. CONTACTO
+Soporte: declarobolsa@agarnung.com
+
+12. NULIDAD PARCIAL
+Si alguna cláusula fuera nula, las demás siguen siendo válidas.
+
+Esto es una licencia, no una venta. El licenciante se reserva todos los derechos
+que no se concedan expresamente.
+
+------------------------------------------------------------------------------
+ENGLISH (courtesy translation — the Spanish text prevails)
+
+DeclaroBolsa Free — Free-of-charge License, version 1.0, effective 27/12/2026.
+By installing or using the Software you accept this License.
+The Software is a tool to help prepare your tax return; it is not tax, legal,
+accounting or financial advice and does not replace a tax adviser.
+1. Parties: "You" is the user; the Licensor is Alejandro Garnung Menéndez,
+   contact declarobolsa@agarnung.com.
+2. License: free of charge, non-exclusive, worldwide, with no term unless
+   terminated, for personal or professional use on any device; backups allowed.
+3. Redistribution: only complete and unmodified, with LICENSE, NOTICE.md,
+   THIRD_PARTY_NOTICES.md and LICENSES/; free of charge (no sale, rental or
+   inclusion in paid products or services); without presenting it as yours.
+   Official copy and SHA256 sums: https://github.com/agarnung/declarobolsa-community.
+4. Restrictions: no modification or distribution of modified versions; no
+   decompiling, disassembling, code extraction or reverse engineering except as
+   expressly permitted by law or by clause 5; your rights under art. 100 of the
+   Spanish Intellectual Property Act (backup copy, observing and studying the
+   Software, decompiling for interoperability) are not limited; no removing or circumventing the operation
+   limit or other technical limits; keep notices; no competing product.
+5. Third-party components keep their own licenses (LGPL-3.0 Qt/PySide6,
+   PyInstaller GPL-2.0 with exception, pandas/numpy BSD-3-Clause, Python
+   PSF-2.0). Nothing in this License limits the rights those licenses grant:
+   you may replace the bundled Qt/PySide6 libraries with modified versions for
+   your own use and reverse engineer the Software to the extent needed to debug
+   such modifications (LGPL-3.0 s. 4).
+6. Privacy: your CSV files are processed on your computer; the only network
+   connection downloads the public ECB exchange rates. See PRIVACY.md.
+7. Not tax advice; no warranty: you must review the results and are solely
+   responsible for your tax return. The Software is free and provided "as is".
+   To the extent permitted by law, the Licensor is not liable for taxes,
+   surcharges, interest or penalties arising from your return, nor for data
+   loss; this does not exclude liability for wilful misconduct or gross
+   negligence, personal injury, or consumers' statutory rights. TERMS.md
+   completes this clause.
+8. Termination: automatic if you breach clauses 3 or 4; you must then stop
+   using and delete the Software.
+9. Changes: a new version of this License applies only to Software versions
+   that include it.
+10. Governing law: Spanish law; consumers may sue in the courts of their
+    domicile and keep the mandatory protection of their EU country of residence.
+11. Contact: declarobolsa@agarnung.com
+12. Severability: if a clause is void, the others remain valid.
+This is a license, not a sale. All rights not expressly granted are reserved.
