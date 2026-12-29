@@ -4,6 +4,14 @@ Binarios gratis de **DeclaroBolsa Free**: genera las tablas de la Renta (casilla
 
 **No es asesoramiento fiscal.** Calcula tablas para que las revises antes de presentar tu declaración.
 
+<p align="center">
+  <a href="https://github.com/agarnung/declarobolsa-community/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Descargar gratis" height="32"></a>
+  &nbsp;
+  <a href="https://declarobolsa.agarnung.com/?ref=declarobolsa-community"><img src="https://img.shields.io/badge/Web-declarobolsa.agarnung.com-0EA5E9?style=for-the-badge&logoColor=white" alt="Web de DeclaroBolsa" height="32"></a>
+  &nbsp;
+  <a href="https://www.buymeacoffee.com/agarnung"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-agarnung-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" height="32"></a>
+</p>
+
 <p align="center"><img src="assets/screenshots/02_resultados.png" alt="DeclaroBolsa Free: tabla de acciones con las casillas 0327, 0328 y 0331 (datos inventados)" width="800"></p>
 
 Este repositorio **solo contiene binarios, sumas de comprobación y textos legales**. No hay código fuente.
@@ -14,7 +22,7 @@ Web: [declarobolsa.agarnung.com](https://declarobolsa.agarnung.com/?ref=declarob
 
 | Sistema | Ventana (recomendada) | Consola |
 |---|---|---|
-| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | Próximamente |
+| Windows 10 u 11 de 64 bits | [`DeclaroBolsaFreeGUI-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-windows.zip) | [`DeclaroBolsaFree-windows.zip`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-windows.zip) |
 | Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`DeclaroBolsaFreeGUI-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFreeGUI-linux.tar.gz) | [`DeclaroBolsaFree-linux.tar.gz`](https://github.com/agarnung/declarobolsa-community/releases/latest/download/DeclaroBolsaFree-linux.tar.gz) |
 | macOS | Próximamente | Próximamente |
 
