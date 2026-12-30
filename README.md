@@ -45,7 +45,7 @@ Get-FileHash .\DeclaroBolsaFreeGUI-windows.zip -Algorithm SHA256   # Windows: co
 - **Windows:** clic derecho en el zip → **Extraer todo** y abre `DeclaroBolsaFreeGUI.exe` dentro de la carpeta (no desde el zip). El binario no está firmado: si sale «Windows protegió su PC», **Más información → Ejecutar de todas formas**.
 - **Linux:** `tar -xzf DeclaroBolsaFreeGUI-linux.tar.gz` y ejecuta `DeclaroBolsaFreeGUI/DeclaroBolsaFreeGUI`.
 
-Cómo exportar la Flex Query de IBKR, qué calcula y qué no: en la web, [«Cómo calculamos»](https://declarobolsa.agarnung.com/legal/como-calculamos.html).
+Cómo exportar la Flex Query de IBKR: [guía paso a paso](https://declarobolsa.agarnung.com/legal/guia-ibkr.html). Qué calcula y qué no: [«Cómo calculamos»](https://declarobolsa.agarnung.com/legal/como-calculamos.html).
 
 ## ¿Más de 75 operaciones, opciones, cortos o dividendos?
 
